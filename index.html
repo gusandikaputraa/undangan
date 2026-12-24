@@ -1,0 +1,75 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Kirim Undangan Gusandika &amp; Dayusri</title>
+<meta name="claude:search" content="Daftar tamu undangan pernikahan dengan pesan siap salin untuk tiap nama. Bisa dicari, difilter per kelompok, dan ditandai yang sudah dikirim.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+:root{--bg:#fbf7f4;--fg:#2b1519;--mut:#7d646a;--line:#e6d9d3;--acc:#8c1c35;--on:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1c1013;--fg:#f4e9e6;--mut:#b69ca2;--line:#3d262c;--acc:#e3b457;--on:#241307;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#1c1013;--fg:#f4e9e6;--mut:#b69ca2;--line:#3d262c;--acc:#e3b457;--on:#241307;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.4 system-ui,sans-serif}
+main{max-width:34rem;margin:auto;padding:16px}
+h1{font:600 1.6rem/1.2 Georgia,serif;color:var(--acc);margin:0 0 4px}
+p{margin:0 0 12px;color:var(--mut)}
+input,select,button{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+.f{display:flex;gap:8px}.f input{flex:1;min-width:0}
+li{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+ul{list-style:none;padding:0}
+li span{flex:1;overflow-wrap:anywhere}
+li.done span{color:var(--mut);text-decoration:line-through}
+li input{width:22px;height:22px;accent-color:var(--acc)}
+button{background:var(--acc);color:var(--on);border:0;font-weight:600}
+textarea{width:100%;height:12rem;box-sizing:border-box}
+</style>
+<main>
+<h1>Gusandika &amp; Dayusri</h1>
+<p id="n"></p>
+<div class="f"><input id="q" placeholder="Cari nama" aria-label="Cari nama"><select id="g" aria-label="Kelompok"><option value="">Semua</option></select></div>
+<textarea id="t" hidden aria-label="Pesan untuk disalin manual"></textarea>
+<ul id="l"></ul>
+</main>
+<script>
+const D={Nasabah:`Ib Oka Genijaya dan Bu Dayu Sri|Rosali Sinarta dan Bu Matilda Maylinda|Bu Dayu Periyanti dan suami|Bu Dayu Sri dan IB Artha|dr. Dayu Risna|dr. Ida Bagus Rendra|Bu Dayu Sri dan Bapak Gede Segara|drg. Suthanaya dan Luh Putu Aswitari|Rivan Cahyadi dan Seri Utami|Ni Made Suliani|Adi Supriyadi|Adek Hedo Yudhistira dan Putri Arini|Dewy Suwathi dan Andree Charlie Sarchan|Agung Eri Modawardani|Kang Sim Fey|Regina Budiman dan Thomas|Wahyu Agustin|Merry Antarina dan Agus Hari Sentana|Dewi Mahayuningrat|Ellen Mulyawati|Ong Rosemary|Thia Miranthi dan Yogi|Andy Andariati dan Made Ardana|Andrio Ardana|drg. Adhi Muliaharta dan istri|Dedy Tri Parsadha|drg. Anggayanti dan suami|Marianto dan Nina|Putri Umbarawati dan Suami|The Sioe Moei|Yunika Indahwati|Indra Willyanto|Tonny Hendrata dan Sugiwati|Meilinda dan Keluarga|Bong Lanny dan Sutedjo Wibowo|Vertina Dwi Ayu Mulyo dan Ulung Wicaksono|dr. Wirama|Cok Indrayuni dan Pak Agus|Prita Ananda Giri dan Weeda Puja|Tri Kartono dan Nani Ratnasari Hambali|Rosita Ardani dan Pasangan|Agung Andien dan Suami|dr Angel`,
+Puri:`Niang Agung|Niang Welly|Bu Alit|Niang Tik|Niang Sutari|Tucak Ompen|Ajung Sumara`,
+Teman:`Yasa dan Istri|Novita|Gung Mira|Umik Rina dan Mas Andre|Devika dan Suami|Widhiw dan Suami|Gein dan Iga|Oce dan Pasangan|Bapak Febri dan Ibu Febri|Mbgung Berlian|Cece Dian dan Suami|Intan Safitri dan Pasangan|Intan Trish dan Komang|Kak Ake dan Suami|Kak Ai dan Suami|Apsari dan Suami Kak Gugun|Shasa dan Gus Pram|Dinda Sarmista dan Indra|Dek Diah dan Suami|Tjokorda Ani|Gita dan Pasangan|Dinna Andriani dan Pasangan|Rosita dan Pasangan|Khania Pranisitha|Yugek dan Suami|Merry dan Suami|Vida Satisva dan Pasangan|Mita Andriani dan Suami|Devita dan Pasangan|Olga dan Pasangan|Stephanie Putri|Ayus dan Pasangan|Megan dan Pasangan|Santhi dan Hardemaa|Saka dan Istri|Andy Saputra|Yessy Diana dan Suami|Dek Juni|Nova dan Suami|Sukma Mardika|Kak Sitaluh|Arik Kothama dan Istri|Lepo dan Istri|Kak Partha dan Istri|Gung Sukma dan Suami|Gung Wik dan Istri|Gung Eka dan Istri|Dena dan Pasangan|Ina dan Suami|Kak Wulan dan Suami|Ib Dharma dan Istri|Gus Raditya|Bagus Windhi dan Istri|Arya Purnama dan Bayu Nengah|Denka dan Istri|Eddo Dwika dan Pasangan|Gita Pramiswari|Dipa Wahyu dan Pasangan|Gung Angga dan Istri|Lisna dan Suami|Hanny dan Suami|Wulan dan Suami|Ekapinayanti dan Suami|Dewi Sandri dan Suami|Tini Sasmita dan Made Prabudi|Dian Kartika|Gus Guntur|Cokde Dwija dan Pasangan|Tjok Agung Semara|Mbak Rek Runia dan Suami|Dayu Tata dan Suami|Winda dan Pasangan|Kak plastik resign|Yusdantara|Suset Primantara dan Istri|Dek Yuni dan Suami|Florentin|Novitanadapdap|Dayu Eka dan Suami|Dayu Sadnya dan Suami|Luhtuyulia|Meidy Sentyanni|Stephanie Putri|Gung Aditya dan Gung Tik|Ida Ayu Mirah dan Suami|Gus Batam dan Ulan Ratna|Jiarik dan Eka Utami|Jodi dan Pasangan|Megadutha|Nancy|Rista|Gungin|Yurika dan Suami|Anita Mang Ayu|Linda dan Suami|Bu Kendri dan Suami|Intan dan Pasangan|Ratna Paramitha|Odie Kusuma|Dayu Ega|Rendi dan Pasangan|Wahyu dan Pasangan|Tira Iswary|Widyajayanti dan Adjiemasdhita|Meta dan Pasangan|Rara dan Pasangan|Gung Intan dan Pasangan|Winda dan Pasangan|Agus Dwipayana|Ida Ayu Mia|Ayumidede dan Suami|Ewix Trisna dan Suami|Dina Darmita dan Suami|Devita Aletresia dan Pasangan|Atik Purniawati dan Pasangan|Jenny Paramita dan Kak Eddy Putra|Dyahtrisna Dewi dan Pasangan|Mega Erde|Dayu Sinta Megana dan Suami|Dian Purnama dan Suami|Mega Antari dan Pasangan|Elita dan Pasangan|Dayu Manik dan Kak Bowjes|Cok Alit dan Istri|Kak Lolenk dan istri`,
+Kantor:`Lieana|Budi Sintya|Echa Apricilia|Rionita|Gede Wira|Budiartini|Yucan|Kartinita|Desi|Gung Inn|Maysa|Tiwi|Dinita dan Suami|Cok Intan|Cahya Putera dan Istri|Ayu Sucipta|Ratih Coryka|Dian Cindra|Benny Sujatmiko|Sang Ayu dan Suami|Nia Yudiana|Aril`};
+const msg=n=>`Kepada Yth.
+Bapak/Ibu/Saudara/i
+*${n}*
+
+Om Swastyastu,
+
+Tanpa mengurangi rasa hormat, perkenankan kami mengundang Bapak/Ibu/Saudara/i, teman sekaligus sahabat, untuk menghadiri acara pernikahan kami :
+
+Berikut link undangan kami untuk info lengkap dari acara bisa kunjungi :
+https://diigitasee.my.id/gusandika-dayusri/?tamu=${encodeURIComponent(n).replace(/%20/g,'+').replace(/%2C/g,',')}
+
+*WAKTU & TEMPAT* 👇👇👇
+
+*Tanggal* : 27 Desember 2026
+*Jam* : 14:00 WITA - SELESAI
+*Alamat* : Griya Kediri Desa Kamasan, Klungkung
+
+*Google Map* : https://maps.app.goo.gl/ZpNTN7YJoGCQKJdo8?g_st=ic
+
+Merupakan suatu kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan untuk hadir dan memberikan doa restu.
+
+Mohon maaf perihal undangan hanya di bagikan melalui pesan ini.
+
+Terima kasih banyak atas perhatiannya.
+
+Om Shanti, Shanti, Shanti, Om.`;
+let S={};try{S=JSON.parse(localStorage.getItem('kirim'))||{}}catch(e){}
+const all=[];for(const k in D){g.add(new Option(k));D[k].split('|').forEach((n,i)=>all.push({k,n,id:k+i}))}
+const count=()=>document.getElementById('n').textContent=`${all.filter(x=>S[x.id]).length} dari ${all.length} sudah dikirim`;
+const save=()=>{try{localStorage.setItem('kirim',JSON.stringify(S))}catch(e){}count()};
+function draw(){l.textContent='';t.hidden=true;for(const x of all){if((g.value&&x.k!=g.value)||!x.n.toLowerCase().includes(q.value.toLowerCase()))continue;
+const li=document.createElement('li'),c=document.createElement('input'),s=document.createElement('span'),b=document.createElement('button');
+c.type='checkbox';c.checked=!!S[x.id];c.ariaLabel='Sudah dikirim: '+x.n;s.textContent=x.n;b.textContent='Salin';li.className=c.checked?'done':'';
+c.onchange=()=>{S[x.id]=c.checked;li.className=c.checked?'done':'';save()};
+b.onclick=async()=>{try{await navigator.clipboard.writeText(msg(x.n));b.textContent='Tersalin'}catch(e){t.hidden=false;li.after(t);t.value=msg(x.n);t.select()}};
+li.append(c,s,b);l.append(li)}}
+q.oninput=g.onchange=draw;draw();count();
+</script>
+
+</body></html>
